@@ -1,0 +1,41 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Original datasets
+data/raw/
+ventas.csv
+marketing.csv
+clientes.csv
+
+# Individual records
+outputs/ventas_limpias.csv
+outputs/marketing_limpio.csv
+outputs/incidencias_ventas.csv
+outputs/duplicados_ventas.csv
+outputs/ventas_alto_rendimiento.csv
+
+# Temporary and compressed files
+*.zip
+*.tmp
+*.log
