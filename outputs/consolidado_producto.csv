@@ -1,0 +1,31 @@
+﻿producto,categoria,ingresos,unidades,ventas,alto_rendimiento,costo,campanas
+Adorno de pared,Decoración,48093.49,633,100,False,14.05,3
+Alfombra,Decoración,44773.06,615,100,False,17.46,3
+Aspiradora,Electrodomésticos,50085.86,651,100,False,16.46,3
+Auriculares,Electrónica,74175.58,958,143,True,15.24,3
+Batidora,Electrodomésticos,50979.2,672,100,False,15.280000000000001,3
+Cafetera,Electrodomésticos,59607.31,765,117,True,18.16,3
+Candelabro,Decoración,11128.8,160,24,False,14.65,3
+Consola de videojuegos,Electrónica,46174.41,623,99,False,12.77,3
+Cortinas,Decoración,44865.03,610,100,False,17.36,3
+Cuadro decorativo,Decoración,54297.6,726,100,True,15.85,3
+Cámara digital,Electrónica,45217.96,638,100,False,16.4,3
+Elementos de cerámica,Decoración,45411.09,636,99,False,16.87,3
+Espejo decorativo,Decoración,46783.31,635,100,False,14.89,3
+Freidora eléctrica,Electrodomésticos,50155.15,630,100,False,13.559999999999999,3
+Heladera,Electrodomésticos,25736.8,330,48,False,13.11,3
+Horno eléctrico,Electrodomésticos,49913.9,633,100,False,13.89,3
+Jarrón decorativo,Decoración,51130.88,672,100,True,13.27,3
+Laptop,Electrónica,46179.48,617,100,False,15.19,3
+Lavadora,Electrodomésticos,48946.44,671,100,False,11.85,3
+Lámpara de mesa,Decoración,82276.38,1112,176,True,15.93,3
+Microondas,Electrodomésticos,72562.89,912,135,True,14.190000000000001,3
+Parlantes Bluetooth,Electrónica,47779.46,660,98,False,13.370000000000001,3
+Plancha de vapor,Electrodomésticos,45196.63,632,100,False,14.120000000000001,3
+Proyector,Electrónica,48187.0,626,99,False,12.47,3
+Rincón de plantas,Decoración,50456.45,691,101,False,16.45,3
+Secadora,Electrodomésticos,52115.450000000004,696,100,True,14.59,3
+SmartWatch,Electrónica,47836.86,620,100,False,14.5,3
+Smartphone,Electrónica,54132.44,665,101,True,15.8,3
+Tablet,Electrónica,25856.57,374,58,False,12.72,3
+Televisor,Electrónica,47038.04,632,100,False,13.13,3

@@ -1,0 +1,352 @@
+﻿producto,mes,ingresos,unidades,ventas,costo,campanas,origen,categoria
+Adorno de pared,2024-01,4510.87,59.0,10.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-02,4604.82,58.0,9.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-03,3355.46,41.0,9.0,4.81,1.0,both,Decoración
+Adorno de pared,2024-04,2379.15,37.0,7.0,5.08,1.0,both,Decoración
+Adorno de pared,2024-05,5127.72,69.0,10.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-06,5501.84,75.0,11.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-07,3147.3199999999997,35.0,5.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-08,6260.6900000000005,75.0,11.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-09,3318.1499999999996,51.0,7.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-10,3599.19,59.0,10.0,4.16,1.0,both,Decoración
+Adorno de pared,2024-11,2805.56,34.0,4.0,0.0,0.0,left_only,Decoración
+Adorno de pared,2024-12,3482.7200000000003,40.0,7.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-01,1642.67,23.0,3.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-02,2415.61,40.0,8.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-03,5629.61,71.0,12.0,4.25,1.0,both,Decoración
+Alfombra,2024-04,5711.97,86.0,13.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-05,5177.71,69.0,8.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-06,1662.29,14.0,4.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-07,4928.48,68.0,12.0,7.39,1.0,both,Decoración
+Alfombra,2024-08,3949.11,71.0,9.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-09,2933.05,47.0,8.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-10,2358.51,25.0,5.0,0.0,0.0,left_only,Decoración
+Alfombra,2024-11,4269.04,50.0,11.0,5.82,1.0,both,Decoración
+Alfombra,2024-12,4095.0099999999998,51.0,7.0,0.0,0.0,left_only,Decoración
+Aspiradora,2024-01,4485.92,69.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-02,4332.7,61.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-03,3307.41,42.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-04,3900.02,58.0,11.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-05,3616.41,47.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-06,3774.91,45.0,6.0,6.24,1.0,both,Electrodomésticos
+Aspiradora,2024-07,4563.55,63.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-08,4643.66,63.0,11.0,7.16,1.0,both,Electrodomésticos
+Aspiradora,2024-09,4139.18,48.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-10,5535.95,57.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-11,2770.8,30.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Aspiradora,2024-12,5015.35,68.0,10.0,3.06,1.0,both,Electrodomésticos
+Auriculares,2024-01,8170.26,112.0,15.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-02,7081.69,103.0,15.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-03,7829.48,98.0,12.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-04,7873.71,100.0,16.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-05,6428.33,84.0,14.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-06,5009.6,61.0,7.0,4.19,1.0,both,Electrónica
+Auriculares,2024-07,7840.04,99.0,18.0,6.06,1.0,both,Electrónica
+Auriculares,2024-08,5376.9,62.0,7.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-09,6830.01,78.0,11.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-10,3236.74,55.0,11.0,0.0,0.0,left_only,Electrónica
+Auriculares,2024-11,4555.89,54.0,9.0,4.99,1.0,both,Electrónica
+Auriculares,2024-12,3942.9300000000003,52.0,8.0,0.0,0.0,left_only,Electrónica
+Batidora,2024-01,3149.56,41.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-02,3630.58,41.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-03,3877.02,66.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-04,5876.68,67.0,9.0,4.48,1.0,both,Electrodomésticos
+Batidora,2024-05,3782.47,57.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-06,3255.3,39.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-07,2078.69,29.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-08,4764.110000000001,71.0,12.0,6.28,1.0,both,Electrodomésticos
+Batidora,2024-09,5337.16,72.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-10,5329.48,58.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Batidora,2024-11,4143.67,52.0,10.0,4.52,1.0,both,Electrodomésticos
+Batidora,2024-12,5754.4800000000005,79.0,11.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-01,7239.320000000001,99.0,12.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-02,5123.54,61.0,15.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-03,5655.66,77.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-04,5354.38,80.0,13.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-05,9825.89,111.0,14.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-06,3035.62,42.0,9.0,5.2,1.0,both,Electrodomésticos
+Cafetera,2024-07,2737.7799999999997,30.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-08,3247.8199999999997,51.0,7.0,12.96,2.0,both,Electrodomésticos
+Cafetera,2024-09,7090.5199999999995,86.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-10,2529.2,31.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-11,4458.71,62.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Cafetera,2024-12,3308.87,35.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Candelabro,2024-01,2610.04,43.0,5.0,0.0,0.0,left_only,Decoración
+Candelabro,2024-05,0.0,0.0,0.0,3.25,1.0,right_only,Decoración
+Candelabro,2024-07,2347.94,35.0,5.0,6.08,1.0,both,Decoración
+Candelabro,2024-08,3326.77,41.0,8.0,0.0,0.0,left_only,Decoración
+Candelabro,2024-09,306.06,6.0,1.0,0.0,0.0,left_only,Decoración
+Candelabro,2024-10,2537.99,35.0,5.0,5.32,1.0,both,Decoración
+Consola de videojuegos,2024-01,4544.26,51.0,10.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-02,1550.6100000000001,17.0,5.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-03,6601.62,86.0,12.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-04,3476.69,41.0,6.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-05,2587.5,36.0,6.0,4.97,1.0,both,Electrónica
+Consola de videojuegos,2024-06,3337.2200000000003,52.0,7.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-07,3687.33,44.0,8.0,3.16,1.0,both,Electrónica
+Consola de videojuegos,2024-08,4593.34,67.0,10.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-09,4787.66,69.0,12.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-10,3488.21,42.0,6.0,0.0,0.0,left_only,Electrónica
+Consola de videojuegos,2024-11,2974.1,49.0,8.0,4.64,1.0,both,Electrónica
+Consola de videojuegos,2024-12,4545.87,69.0,9.0,0.0,0.0,left_only,Electrónica
+Cortinas,2024-01,4679.25,57.0,8.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-02,3009.37,41.0,7.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-03,3825.64,48.0,10.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-04,3987.6099999999997,60.0,9.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-05,6389.66,68.0,11.0,5.67,1.0,both,Decoración
+Cortinas,2024-06,5440.1,61.0,11.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-07,3231.29,49.0,7.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-08,2254.94,29.0,5.0,6.47,1.0,both,Decoración
+Cortinas,2024-09,2690.06,44.0,8.0,5.22,1.0,both,Decoración
+Cortinas,2024-10,3157.46,52.0,8.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-11,2685.19,38.0,8.0,0.0,0.0,left_only,Decoración
+Cortinas,2024-12,3514.46,63.0,8.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-01,3761.05,57.0,9.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-02,10992.57,137.0,16.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-03,4158.7699999999995,62.0,6.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-04,4020.5099999999998,49.0,6.0,5.27,1.0,both,Decoración
+Cuadro decorativo,2024-05,6384.06,91.0,13.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-06,1920.6999999999998,25.0,4.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-07,1924.25,27.0,5.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-08,2884.07,37.0,6.0,5.28,1.0,both,Decoración
+Cuadro decorativo,2024-09,5253.66,72.0,11.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-10,2453.92,28.0,6.0,0.0,0.0,left_only,Decoración
+Cuadro decorativo,2024-11,5594.68,72.0,9.0,5.3,1.0,both,Decoración
+Cuadro decorativo,2024-12,4949.36,69.0,9.0,0.0,0.0,left_only,Decoración
+Cámara digital,2024-01,3567.7,42.0,8.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-02,3793.22,47.0,8.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-03,3715.05,54.0,9.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-04,3536.92,62.0,11.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-05,3543.29,49.0,6.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-06,5017.46,62.0,8.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-07,3149.42,49.0,7.0,5.46,1.0,both,Electrónica
+Cámara digital,2024-08,4311.58,64.0,11.0,4.1,1.0,both,Electrónica
+Cámara digital,2024-09,3685.4900000000002,47.0,6.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-10,2082.8599999999997,41.0,8.0,6.84,1.0,both,Electrónica
+Cámara digital,2024-11,4879.73,67.0,10.0,0.0,0.0,left_only,Electrónica
+Cámara digital,2024-12,3935.24,54.0,8.0,0.0,0.0,left_only,Electrónica
+Elementos de cerámica,2024-01,4048.35,53.0,11.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-02,4406.21,54.0,11.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-03,3628.54,48.0,7.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-04,2560.48,34.0,6.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-05,2614.87,45.0,8.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-06,4215.79,63.0,9.0,5.44,1.0,both,Decoración
+Elementos de cerámica,2024-07,2866.89,36.0,6.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-08,1348.32,28.0,6.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-09,5115.18,88.0,12.0,11.43,2.0,both,Decoración
+Elementos de cerámica,2024-10,4205.67,51.0,7.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-11,5151.09,80.0,9.0,0.0,0.0,left_only,Decoración
+Elementos de cerámica,2024-12,5249.7,56.0,7.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-01,6843.6,84.0,14.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-02,2666.84,36.0,7.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-03,2755.4,35.0,6.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-04,4296.53,63.0,8.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-05,4390.06,65.0,9.0,5.24,1.0,both,Decoración
+Espejo decorativo,2024-06,4774.87,49.0,7.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-07,4116.5,54.0,9.0,4.9,1.0,both,Decoración
+Espejo decorativo,2024-08,3923.74,53.0,9.0,4.75,1.0,both,Decoración
+Espejo decorativo,2024-09,3104.63,45.0,8.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-10,2843.48,37.0,6.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-11,3275.7200000000003,62.0,9.0,0.0,0.0,left_only,Decoración
+Espejo decorativo,2024-12,3791.94,52.0,8.0,0.0,0.0,left_only,Decoración
+Freidora eléctrica,2024-01,4795.4,53.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-02,2944.24,38.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-03,8034.86,99.0,13.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-04,5733.83,66.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-05,2570.28,33.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-06,1810.3,26.0,5.0,4.37,1.0,both,Electrodomésticos
+Freidora eléctrica,2024-07,2252.56,28.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-08,2550.81,35.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-09,4687.77,61.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-10,3361.15,47.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Freidora eléctrica,2024-11,7940.67,99.0,14.0,3.92,1.0,both,Electrodomésticos
+Freidora eléctrica,2024-12,3473.28,45.0,7.0,5.27,1.0,both,Electrodomésticos
+Heladera,2024-01,2119.19,19.0,2.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-03,2699.05,26.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-04,1720.23,43.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-05,4574.42,57.0,10.0,8.73,2.0,both,Electrodomésticos
+Heladera,2024-06,2674.38,38.0,4.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-07,0.0,0.0,0.0,4.38,1.0,right_only,Electrodomésticos
+Heladera,2024-09,3323.6400000000003,36.0,3.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-10,1928.63,33.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-11,3433.65,38.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Heladera,2024-12,3263.61,40.0,4.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-01,3009.89,43.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-02,126.0,4.0,1.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-03,5549.26,62.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-04,5632.26,65.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-05,7433.780000000001,83.0,12.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-06,3606.8,54.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-07,5559.79,82.0,13.0,5.65,1.0,both,Electrodomésticos
+Horno eléctrico,2024-08,3704.79,49.0,7.0,5.16,1.0,both,Electrodomésticos
+Horno eléctrico,2024-09,1239.0,17.0,4.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-10,4909.41,52.0,8.0,3.08,1.0,both,Electrodomésticos
+Horno eléctrico,2024-11,2791.71,39.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Horno eléctrico,2024-12,6351.21,83.0,15.0,0.0,0.0,left_only,Electrodomésticos
+Jarrón decorativo,2024-01,5276.54,72.0,11.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-02,4334.0599999999995,48.0,5.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-03,7630.55,98.0,13.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-04,3118.82,38.0,8.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-05,3499.55,44.0,9.0,4.65,1.0,both,Decoración
+Jarrón decorativo,2024-06,3292.37,48.0,8.0,4.52,1.0,both,Decoración
+Jarrón decorativo,2024-07,2514.12,28.0,4.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-08,3874.01,51.0,9.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-09,4784.35,66.0,10.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-10,5804.7,76.0,9.0,0.0,0.0,left_only,Decoración
+Jarrón decorativo,2024-11,5749.34,83.0,11.0,4.1,1.0,both,Decoración
+Jarrón decorativo,2024-12,1252.47,20.0,3.0,0.0,0.0,left_only,Decoración
+Laptop,2024-01,1428.23,25.0,5.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-02,4251.4,64.0,9.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-03,4486.54,69.0,8.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-04,3839.79,45.0,8.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-05,3613.7400000000002,55.0,9.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-06,3409.14,51.0,9.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-07,4575.65,53.0,8.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-08,3804.4,51.0,8.0,0.0,0.0,left_only,Electrónica
+Laptop,2024-09,4946.34,65.0,14.0,4.89,1.0,both,Electrónica
+Laptop,2024-10,5047.68,57.0,8.0,4.68,1.0,both,Electrónica
+Laptop,2024-11,2419.3,32.0,6.0,5.62,1.0,both,Electrónica
+Laptop,2024-12,4357.27,50.0,8.0,0.0,0.0,left_only,Electrónica
+Lavadora,2024-01,5155.29,74.0,12.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-02,3331.57,45.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-03,4223.1,68.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-04,3696.83,50.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-05,5113.9800000000005,62.0,9.0,8.29,2.0,both,Electrodomésticos
+Lavadora,2024-06,2387.11,29.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-07,9047.02,119.0,15.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-08,4847.11,54.0,11.0,3.56,1.0,both,Electrodomésticos
+Lavadora,2024-09,2115.33,39.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-10,3194.34,46.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-11,2923.33,50.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Lavadora,2024-12,2911.43,35.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Lámpara de mesa,2024-01,9194.25,120.0,16.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-02,7319.77,108.0,18.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-03,7769.16,101.0,18.0,5.54,1.0,both,Decoración
+Lámpara de mesa,2024-04,12383.81,154.0,28.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-05,9096.28,113.0,14.0,5.88,1.0,both,Decoración
+Lámpara de mesa,2024-06,3985.49,44.0,10.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-07,6277.59,94.0,15.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-08,4007.08,61.0,8.0,4.51,1.0,both,Decoración
+Lámpara de mesa,2024-09,4740.24,70.0,11.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-10,1433.8600000000001,20.0,4.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-11,8596.93,119.0,18.0,0.0,0.0,left_only,Decoración
+Lámpara de mesa,2024-12,7471.92,108.0,16.0,0.0,0.0,left_only,Decoración
+Microondas,2024-01,1170.47,23.0,3.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-02,4905.76,57.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-03,4289.46,69.0,12.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-04,3542.03,38.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-05,5281.87,62.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-06,8250.85,99.0,15.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-07,8717.08,116.0,17.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-08,11787.16,143.0,20.0,4.94,1.0,both,Electrodomésticos
+Microondas,2024-09,7842.67,91.0,12.0,9.25,2.0,both,Electrodomésticos
+Microondas,2024-10,4349.96,50.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-11,7234.68,102.0,13.0,0.0,0.0,left_only,Electrodomésticos
+Microondas,2024-12,5190.9,62.0,11.0,0.0,0.0,left_only,Electrodomésticos
+Parlantes Bluetooth,2024-01,1575.09,30.0,6.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-02,2242.34,32.0,5.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-03,2429.5099999999998,36.0,4.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-04,2707.3599999999997,41.0,7.0,4.42,1.0,both,Electrónica
+Parlantes Bluetooth,2024-05,5912.66,69.0,12.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-06,5106.13,56.0,8.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-07,4523.33,62.0,9.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-08,4910.42,66.0,9.0,2.95,1.0,both,Electrónica
+Parlantes Bluetooth,2024-09,4040.55,56.0,9.0,6.0,1.0,both,Electrónica
+Parlantes Bluetooth,2024-10,6969.22,90.0,11.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-11,5324.03,89.0,12.0,0.0,0.0,left_only,Electrónica
+Parlantes Bluetooth,2024-12,2038.82,33.0,6.0,0.0,0.0,left_only,Electrónica
+Plancha de vapor,2024-01,4239.95,66.0,12.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-02,6402.75,95.0,11.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-03,4313.56,64.0,9.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-04,5604.08,67.0,10.0,5.41,1.0,both,Electrodomésticos
+Plancha de vapor,2024-05,2320.57,34.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-06,4646.0,68.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-07,1600.1100000000001,28.0,5.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-08,4111.05,55.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-09,1928.5300000000002,23.0,5.0,4.02,1.0,both,Electrodomésticos
+Plancha de vapor,2024-10,1928.23,29.0,6.0,4.69,1.0,both,Electrodomésticos
+Plancha de vapor,2024-11,3823.77,49.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Plancha de vapor,2024-12,4278.03,54.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Proyector,2024-01,4846.57,59.0,7.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-02,5386.29,73.0,11.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-03,3657.73,40.0,8.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-04,3749.3,46.0,8.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-05,1990.1,30.0,8.0,3.68,1.0,both,Electrónica
+Proyector,2024-06,2607.37,35.0,7.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-07,3845.6800000000003,53.0,8.0,8.790000000000001,2.0,both,Electrónica
+Proyector,2024-08,4220.22,71.0,11.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-09,3995.8799999999997,47.0,7.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-10,2836.29,33.0,5.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-11,5658.030000000001,64.0,9.0,0.0,0.0,left_only,Electrónica
+Proyector,2024-12,5393.54,75.0,10.0,0.0,0.0,left_only,Electrónica
+Rincón de plantas,2024-01,4761.99,68.0,11.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-02,5158.56,85.0,10.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-03,4043.3500000000004,52.0,8.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-04,3904.61,44.0,9.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-05,3515.87,44.0,8.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-06,4203.92,64.0,7.0,5.76,1.0,both,Decoración
+Rincón de plantas,2024-07,2933.49,49.0,7.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-08,3690.84,39.0,8.0,4.88,1.0,both,Decoración
+Rincón de plantas,2024-09,3883.08,53.0,8.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-10,5885.49,78.0,11.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-11,4991.16,67.0,7.0,0.0,0.0,left_only,Decoración
+Rincón de plantas,2024-12,3484.09,48.0,7.0,5.81,1.0,both,Decoración
+Secadora,2024-01,5139.61,62.0,10.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-02,4166.58,60.0,8.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-03,2571.75,37.0,4.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-04,5985.35,90.0,12.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-05,11223.57,125.0,16.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-06,2981.11,40.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-07,4864.26,68.0,9.0,5.1,1.0,both,Electrodomésticos
+Secadora,2024-08,2327.09,25.0,3.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-09,2161.04,31.0,6.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-10,3874.05,50.0,7.0,0.0,0.0,left_only,Electrodomésticos
+Secadora,2024-11,2606.55,32.0,6.0,5.69,1.0,both,Electrodomésticos
+Secadora,2024-12,4214.49,76.0,13.0,3.8,1.0,both,Electrodomésticos
+SmartWatch,2024-01,5074.63,64.0,11.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-02,4777.14,65.0,11.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-03,4710.3,48.0,7.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-04,3616.9,47.0,7.0,5.07,1.0,both,Electrónica
+SmartWatch,2024-05,5572.26,63.0,8.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-06,3418.89,56.0,10.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-07,3581.16,36.0,8.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-08,2668.51,44.0,9.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-09,3022.62,47.0,6.0,0.0,0.0,left_only,Electrónica
+SmartWatch,2024-10,7112.79,89.0,13.0,4.59,1.0,both,Electrónica
+SmartWatch,2024-11,2856.7,41.0,6.0,4.84,1.0,both,Electrónica
+SmartWatch,2024-12,1424.9599999999998,20.0,4.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-01,6831.0599999999995,84.0,13.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-02,4821.75,76.0,12.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-03,8654.9,77.0,10.0,6.37,1.0,both,Electrónica
+Smartphone,2024-04,4450.03,61.0,8.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-05,4624.61,62.0,9.0,4.65,1.0,both,Electrónica
+Smartphone,2024-06,1016.6999999999999,15.0,2.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-07,4052.7999999999997,41.0,8.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-08,1297.2,20.0,6.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-09,3741.65,41.0,6.0,4.78,1.0,both,Electrónica
+Smartphone,2024-10,6543.73,88.0,14.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-11,2641.66,39.0,5.0,0.0,0.0,left_only,Electrónica
+Smartphone,2024-12,5456.35,61.0,8.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-01,2128.3,38.0,7.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-02,1771.88,20.0,3.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-03,1391.6,25.0,3.0,3.4,1.0,both,Electrónica
+Tablet,2024-04,2539.28,37.0,7.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-05,1633.04,14.0,2.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-06,4743.67,70.0,12.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-07,1693.44,20.0,2.0,9.32,2.0,both,Electrónica
+Tablet,2024-08,2723.4,41.0,7.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-09,3758.04,60.0,8.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-10,214.65,5.0,1.0,0.0,0.0,left_only,Electrónica
+Tablet,2024-12,3259.27,44.0,6.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-01,3605.68,51.0,8.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-02,3124.59,41.0,7.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-03,5984.81,93.0,16.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-04,3231.5299999999997,46.0,8.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-05,5882.7,71.0,13.0,3.96,1.0,both,Electrónica
+Televisor,2024-06,3394.24,45.0,5.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-07,3572.41,52.0,6.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-08,8271.01,97.0,13.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-09,986.31,20.0,5.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-10,3364.29,44.0,9.0,0.0,0.0,left_only,Electrónica
+Televisor,2024-11,3396.1000000000004,32.0,5.0,4.19,1.0,both,Electrónica
+Televisor,2024-12,2224.37,40.0,5.0,4.98,1.0,both,Electrónica

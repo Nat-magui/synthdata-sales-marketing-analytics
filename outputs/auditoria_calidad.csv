@@ -1,0 +1,4 @@
+﻿dataset,filas_antes,columnas_antes,nulos_antes,filas_con_nulos_antes,duplicados_exactos_antes,ids_repetidos_antes,filas_despues,columnas_despues,nulos_despues,filas_con_nulos_despues,duplicados_exactos_despues,ids_repetidos_despues
+ventas,3035,6,4,2,35,35,2998,8,0,0,0,0
+marketing,90,6,0,0,0,0,90,8,0,0,0,0
+clientes,567,5,0,0,0,0,567,5,0,0,0,0
