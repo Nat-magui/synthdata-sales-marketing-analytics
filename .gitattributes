@@ -1,0 +1,16 @@
+# Normalize text files
+* text=auto
+
+# Source code and documentation
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.csv text eol=lf
+*.html text eol=lf
+*.svg text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pptx binary
